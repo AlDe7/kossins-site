@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<meta name="version" content="2026-12-26 13:37:26">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-HuYI18kleGIZ1e/qU4kLeLh0JoSadmOaFT6yYQK+mKY=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://fnatzgrxkcoldauukacv.supabase.co wss://fnatzgrxkcoldauukacv.supabase.co; frame-src https://challenges.cloudflare.com; manifest-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
+<meta name="version" content="2026-12-26 13:40:07">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-oqtecc8Wv4R9LeNgsYgy+xKc21tgk2sqmQwKkEJlFRs=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://fnatzgrxkcoldauukacv.supabase.co wss://fnatzgrxkcoldauukacv.supabase.co; frame-src https://challenges.cloudflare.com; manifest-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="strict-origin-when-cross-origin"><title>Kossins</title>
 <meta name="claude:search" content="Prototype cliquable de Kossins, une appli québécoise pour donner et récupérer des objets gratuitement. On choisit sa position, on touche un objet dans la grille ou sur la carte, on le demande avec un jeton, on s'abonne à Kossins+ ou achète des jetons en démo, on choisit à qui donner, on voit ce que les gens cherchent et on leur propose un objet qui correspond, on réserve chez un commerce, on passe par un point de dépôt, l'équipe vérifie les annonces avec l'avis d'une IA, on publie une annonce et on suit ses messages. Bandeau jaune chaleureux, vignettes colorées et icônes à contour. Petites annonces gratuites, seconde main.">
@@ -78,7 +78,7 @@ nav{display:flex;gap:20px}nav a{position:relative;display:flex;align-items:cente
 .c{position:relative}.c>button:first-child{display:block;width:100%;text-align:left}.im.k-objet{--k:light-dark(#ffe0d9,#5a3148)}.im.k-bouffe{--k:light-dark(#ffefb5,#57481f)}.im.k-trottoir{--k:light-dark(#d9e7ff,#2b3b73)}.im.k-demande{--k:light-dark(#e7e0ff,#3e3570)}.im .ob{width:80%;height:80%}.im{display:grid;place-items:center;aspect-ratio:1;border-radius:14px;overflow:hidden;background:var(--k,var(--tile));margin-bottom:8px}.im img{width:100%;height:100%;object-fit:cover;display:block}.gd{width:34%;height:34%;stroke-width:1.500}
 .fv{position:absolute;top:6px;right:6px;width:44px;height:44px;border-radius:14px;background:#fff;color:#151515;display:grid;place-items:center}.fv[aria-pressed=true] svg{fill:#ffd23f}.vide{display:grid;gap:10px;justify-items:start;padding:32px 0}.pied{margin-top:28px}
 </style>
-<div id="tir" aria-hidden="true" hidden><svg viewBox="0 0 340 96"></svg></div><main id="app"></main>
+<div id="tir" aria-hidden="true" hidden><div></div></div><main id="app"></main>
 <style>
 dialog{border:0;padding:0;border-radius:20px;background:var(--bg);color:var(--ink);width:min(520px,calc(100vw - 20px));max-height:min(90dvh,820px);overflow:auto}dialog::backdrop{background:#000a}
 .d{padding:16px 18px 20px;display:grid;gap:12px}dialog>.im{aspect-ratio:4/3;border-radius:0;margin:0}.x{position:sticky;top:8px;float:right;margin:8px 8px -52px 0;width:44px;height:44px;border-radius:14px;background:#fff;color:#151515;font-size:24px;z-index:2}
@@ -142,7 +142,7 @@ form.f{display:grid;gap:16px;max-width:560px}.f .tabs{margin:0}.f .b{justify-sel
 .ms{display:grid;gap:6px}.ms p{max-width:85%;padding:9px 12px;border-radius:16px;background:var(--tile);justify-self:start;overflow-wrap:anywhere}.ms .me{justify-self:end;background:var(--blue);color:var(--on)}.ms .sy{background:none;color:var(--soft);justify-self:center;font-size:14px}
 .gros{display:flex;gap:14px;align-items:center;background:var(--sun);color:var(--night);--soft:#3d4470;--red:#d8432f;border-radius:20px;padding:20px}.gros .ic{width:44px;height:44px}.gros strong{display:block;font-size:26px;line-height:1.15}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:28px 32px;margin-top:20px}.cols>div>h3{font-weight:700}
 /* fenêtre ouverte : l'arrière ne défile plus */
-html:has(#dlg[open]){overflow:hidden}html{overscroll-behavior-y:none}#tir{position:absolute;inset:0 0 auto;overflow:hidden;background:light-dark(#ffd23f,#1d1e21);--tr:light-dark(#1b2250,#fff)}#tir svg{position:absolute;left:50%;translate:-50% 0;width:340px;height:96px;fill:none;stroke:var(--tr);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#tir[hidden]{display:none}#app.tire{position:relative;z-index:1;will-change:transform}#app.tire .scene{margin-top:0;padding-top:0}@media(pointer:fine){html{scrollbar-gutter:stable}}dialog{overscroll-behavior:contain}
+html:has(#dlg[open]){overflow:hidden}html{overscroll-behavior-y:none}#tir{position:fixed;inset:0 0 auto;height:146px;overflow:hidden;z-index:4;pointer-events:none;color:light-dark(#1b2250,#fff)}#tir[hidden]{display:none}#tir>div{position:absolute;inset:0 0 auto;height:117px;overflow:hidden;border-radius:0 0 24px 24px;background:light-dark(#fff,#24262b);box-shadow:0 8px 22px light-dark(#1b22501f,#0007);will-change:transform}#tir svg{position:absolute;left:50%;top:0;overflow:visible;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;will-change:transform}@media(pointer:fine){html{scrollbar-gutter:stable}}dialog{overscroll-behavior:contain}
 /* couche iPhone : fond groupé, cartes blanches, verre, capsules */
 :root{--fond:light-dark(#f3f2f8,#0c0e22);--bg:light-dark(#fff,#1c2047);--line:light-dark(#3c3c4326,#ffffff26);--remp:light-dark(#7676801f,#8f95d033);--verre:light-dark(#ffffffd4,#1c2047d9);--rond:ui-rounded,"SF Pro Rounded",Gabarito,system-ui,sans-serif}
 body{background:var(--fond);font:17px/1.4 -apple-system,BlinkMacSystemFont,Figtree,system-ui,sans-serif;padding-bottom:calc(112px + env(safe-area-inset-bottom,0px));-webkit-font-smoothing:antialiased}
@@ -829,25 +829,35 @@ async function maj(){if(!VER||Date.now()-dmaj<15e3)return;dmaj=Date.now();try{co
 const h=await(await fetch(location.pathname,{cache:'reload'})).text();if(!h.includes('content="'+n+'"'))return;sauve();setTimeout(()=>{if(!D.open&&vue()!=='donner')location.reload()},900)}catch{}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)maj()});setTimeout(maj,1500);
 // Tirer pour rafraîchir : des kossins tombent dans la boîte, puis un cœur en sort
-{const Z=$('#tir'),G=Z.firstChild,H=96,OB=['sofa','plante','lampe','livres','patins','pommes','chaise','chaudron','velo','cannes'],{sin,cos,PI,exp,floor}=Math,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),fr=v=>v-floor(v),jus=v=>1-(1-v)**3;let f='',p=0,y0=0,x0=0,c0=0,t0=0,base=0,tour=0,pret=0,haut=0;
-const coeur=(x,y,k,a=0)=>`<path transform="translate(${x} ${y}) rotate(${a}) scale(${k})" d="M0 5C-7 .6-6.4-5-3-5-1-5 0-3 0-3S1-5 3-5C6.400-5 7 .6 0 5z" fill="#f58b7b"/>`,
-eclat=(x,y,q)=>{if(q>=1)return'';const d=14+jus(q)*44;let o=`<g opacity="${1-q*q}">`;for(let i=0;i<8;i++){const a=i*PI/4+.4,X=x+cos(a)*d*1.3,Y=y+sin(a)*d*.75;o+=i%2?`<circle cx="${X}" cy="${Y}" r="3" fill="#fff"/>`:coeur(X,Y,.8,a*40)}return o+'</g>'},
-boite=(y,dx,dy,a)=>`<g transform="translate(170 ${y}) rotate(${a}) scale(${2.9*dx} ${2.9*dy})" stroke-width="1.150"><path d="M-8-8H8V-2a2 2 0 0 1-2 2H-6a2 2 0 0 1-2-2z" style="fill:light-dark(#fff,#ffd23f)"/><path d="M-8-8l-3.400-2.400M8-8l3.400-2.400"/></g>`,
-dessin=(c,q)=>{let o='';if(q==null){const B=.15,V=.4;if(!calme())for(let k=Math.max(0,floor((c-V)/B));k<=floor(c/B);k++){const u=(c-k*B)/V;if(u<0||u>1)continue;const w=k%2?1:-1,z=u>.85?cl((1-u)/.15,.15):1;o+=`<g transform="translate(${170+w*(1-u)*(26+k*17%34)} ${-10+u*u*84}) rotate(${w*(1-u)*200}) scale(${2.3*z}) translate(-12 -12)"><use href="#${OB[(k+tour)%OB.length]}" width="24" height="24"/></g>`}
-const h=c>V&&!calme()?exp(-fr((c-V)/B)*3)*.17:0;return o+boite(90,1+h,1-h,h?sin(c*30)*2:0)}
-const h=sin(cl(q*2)*PI),e=jus(cl(q*2.5));return eclat(170,34,q)+coeur(170,66-e*36,2.6*e+h*.5,sin(q*14)*10*(1-q))+boite(90-h*9,1-h*.1,1+h*.13,0)},
-mets=(v,c,q)=>{Z.style.height=(haut?base:0)+v*H+'px';A.style.transform=`translateY(${v*H}px)`;G.innerHTML=dessin(c,q)},
-fini=()=>{f='';p=0;Z.hidden=true;G.innerHTML='';A.style.transform='';A.classList.remove('tire');tour+=7},
-pas=n=>{if(!f)return;const c=Math.max(0,(n-c0)/1000),t=Math.max(0,(n-t0)/1000);
-if(f==='tire')mets(p,c);else if(f==='charge'){mets(1+(calme()?0:sin(c*26)*.025),c);if(t>(calme()?.3:.75)&&pret){f='fin';t0=n;rend()}}
-else if(f==='fin'){const v=cl((t-.42)/.26);mets((1-v)**2,c,cl(t/.6));if(t>.68)return fini()}else{p=cl(p-.12);mets(p,c);if(!p)return fini()}requestAnimationFrame(pas)},
-debut=()=>{const h=$('header');base=h.offsetTop+h.offsetHeight;haut=!!$('.scene');Z.style.top=haut?0:base+'px';G.style.top=haut?base+'px':0;tap?.a?.cancel();tap=null;Z.hidden=false;A.classList.add('tire');f='tire';p=0;c0=t0=performance.now();requestAnimationFrame(pas)};
+{const Z=$('#tir'),P=Z.firstChild,H=117,OB=['sofa','plante','lampe','livres','patins','pommes','chaise','chaudron','velo','cannes'],{sin,cos,PI,floor,min,max,abs}=Math,cl=(v,a=0,b=1)=>max(a,min(b,v)),jus=v=>1-(1-v)**3,rond=v=>v<.5?2*v*v:1-(2-2*v)**2/2,rebond=v=>1+2.4*(v-1)**3+1.4*(v-1)**2;
+const CO='<path d="M12 21C-2 12 0 2 6 2c4 0 6 4 6 4s2-4 6-4c6 0 8 10-6 19z" fill="#f58b7b"/>',svg=(l,vb,h,t)=>`<svg width="${l}" height="${l}" viewBox="${vb}" stroke-width="${t}" style="margin-left:${-l/2}px">${h}</svg>`;
+P.innerHTML=[0,1,2,3].map(()=>svg(42,'0 0 24 24','<use/>',1.5)).join('')+[...Array(8)].map((_,i)=>svg(13,'0 0 24 24',i%2?'<circle cx="12" cy="12" r="8" fill="#ffd23f"/>':CO,3.4)).join('')+svg(38,'0 0 24 24',CO,1.7)+svg(66,'0 0 24 24','<path d="M4 8h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" fill="#ffd23f"/><path d="M4 8 .8 5.400M20 8l3.200-2.600"/>',1.15);
+const E=[...P.children],ob=E.slice(0,4),gr=E.slice(4,12),co=E[12],bo=E[13];bo.style.transformOrigin='50% 83%';
+// Des éléments fixes que seul « transform » déplace : le téléphone les anime sans recalculer la page
+const mv=(x,o,t)=>{x.style.opacity=o;x.style.transform=t};
+let f='',p=0,vise=0,y0=0,x0=0,t0=0,av=0,c=0,tour=0,pret=0,e=0,ve=0,r=0,vr=0,tombe=0,nes=[];
+const B=.17,V=.5,pose=q=>{P.style.transform=`translate3d(0,${(p-1)*H}px,0)`;const haut=(1-p)*H,sol=H-34;
+ob.forEach((x,i)=>{const k=nes[i],u=k==null?2:(c-k*B)/V;if(u<0||u>=1){x.style.opacity=0;return}const w=k%2?1:-1,z=u>.78?1-rond((u-.78)/.22)*.62:1;mv(x,min(1,u*8),`translate3d(${w*(1-u)*(30+k*17%30)}px,${haut-44+(sol-haut+22)*(u*.25+u*u*.75)}px,0) rotate(${w*(1-u)*170}deg) scale(${z})`)});
+const g=q==null?0:rebond(cl(q/.32)),d=q==null?0:jus(cl(q/.6));mv(co,q==null?0:1,`translate3d(0,${64-g*50}px,0) scale(${max(.01,g)})`);
+gr.forEach((x,i)=>{const a=i*PI/4+.4,l=12+d*50;mv(x,q==null?0:(1-cl(q/.6))**.7,`translate3d(${cos(a)*l*1.7}px,${28+sin(a)*l*.6}px,0) rotate(${a*50}deg) scale(${1.1-d*.4})`)});
+bo.style.transform=`translate3d(0,${H-72}px,0) rotate(${r}deg) scale(${1+e},${1-e})`},
+fini=()=>{f='';p=vise=0;Z.hidden=true;tour+=7},
+pas=n=>{if(!f)return;const dt=min(.034,(n-av)/1000);av=n;c+=dt;const t=(n-t0)/1000;let q=null;
+if(f!=='fin'&&f!=='lache'&&!calme()){const k=floor(c/B);for(let j=max(0,k-3);j<=k;j++)if(nes[j%4]!==j&&(c-j*B)/V<.3){nes[j%4]=j;ob[j%4].firstChild.setAttribute('href','#'+OB[(j+tour)%OB.length])}}
+const l=floor((c-V*.92)/B)+1;if(l>tombe&&f!=='lache'){if(nes.includes(l-1)&&!calme()){ve+=2.3;vr+=l%2?-70:70}tombe=l}
+for(let i=0;i<2;i++){const h=dt/2;ve+=(-520*e-20*ve)*h;e+=ve*h;vr+=(-420*r-17*vr)*h;r+=vr*h}
+if(f==='tire')p+=(vise-p)*(1-Math.exp(-dt*28));
+else if(f==='charge'){p+=(1-p)*(1-Math.exp(-dt*16));if(t>(calme()?.3:.7)&&pret){f='fin';t0=n;nes=[];ve-=3.2;rend()}}
+else if(f==='fin'){q=t;if(t>.55)p=1-rond(cl((t-.55)/.32));if(t>.88)return fini()}
+else{p-=max(.02,p*(1-Math.exp(-dt*18)));if(p<=0)return fini()}
+pose(q);requestAnimationFrame(pas)},
+debut=()=>{const h=$('header');Z.style.top=h.offsetTop+h.offsetHeight+'px';Z.hidden=false;tap?.a?.cancel();tap=null;f='tire';p=vise=c=e=ve=r=vr=tombe=0;nes=[];av=t0=performance.now();pose(null);requestAnimationFrame(pas)};
 const recharge=async()=>{maj()}; // la vraie version ira chercher les nouveautés ici
 const permis=v=>!f&&!D.open&&v.touches.length===1&&scrollY<=0&&vue()!=='donner'&&!(vue()==='accueil'&&S.f.carte)&&!v.target.closest('input,textarea,select,nav,dialog');
 let on=0;addEventListener('touchstart',v=>{on=permis(v)?1:0;y0=v.touches[0].clientY;x0=v.touches[0].clientX},{passive:true});
 addEventListener('touchmove',v=>{if(!on)return;const d=v.touches[0].clientY-y0;if(on===1){const l=Math.abs(v.touches[0].clientX-x0);if(d>=0&&d>=l&&v.cancelable)v.preventDefault();if(Math.max(Math.abs(d),l)<8)return;if(d<=0||l>d*1.2||scrollY>1){on=0;return}on=2;y0+=8;debut();return}
-if(f!=='tire'){on=0;return}if(v.cancelable)v.preventDefault();const k=d/75,av=p;p=k<=1?cl(k):1+Math.min(.15,(k-1)*.12);if(av<.9&&p>=.9)try{navigator.vibrate?.(8)}catch{}},{passive:false});
-const lache=v=>{if(on!==2)return;on=0;if(f!=='tire')return;if(p>=.9){f='charge';t0=performance.now();pret=0;recharge().catch(()=>{}).finally(()=>pret=1)}else f='lache'};addEventListener('touchend',lache);addEventListener('touchcancel',lache);
+if(f!=='tire'){on=0;return}if(v.cancelable)v.preventDefault();const k=vise;vise=cl(d/80);if(k<.85&&vise>=.85)try{navigator.vibrate?.(8)}catch{}},{passive:false});
+const lache=v=>{if(on!==2)return;on=0;if(f!=='tire')return;if(vise>=.85){f='charge';t0=performance.now();pret=0;recharge().catch(()=>{}).finally(()=>pret=1)}else f='lache'};addEventListener('touchend',lache);addEventListener('touchcancel',lache);
 addEventListener('hashchange',()=>{if(f)fini()})}
 addEventListener('hashchange',()=>passe(vt=>{rend(vt);const v=vue();scrollTo(0,v==='accueil'||v==='messages'?POS[v]||0:0)}));
 document.querySelector('nav').addEventListener('click',v=>{if(v.target.closest('a[aria-current]'))scrollTo({top:0,behavior:calme()?'instant':'smooth'})});
